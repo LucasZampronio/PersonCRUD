@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "5LL7V8wSL8s=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lucas\\Desktop\\C#\\PersonCRUD\\PersonCRUD.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lucas\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\lucas\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
